@@ -1,2 +1,6 @@
-/assets/*
-  Cache-Control: public, max-age=2592000
+/assets/img/*
+  Cache-Control: public, max-age=86400
+/assets/video/*
+  Cache-Control: public, max-age=86400
+/assets/fuentes/*
+  Cache-Control: public, max-age=86400
