@@ -7,3 +7,5 @@
 /assets/fuentes/*
   Cache-Control: public, max-age=86400
   Access-Control-Allow-Origin: *
+/assets/img/logo-visualstatus-simbolo.png
+  Access-Control-Allow-Origin: *
