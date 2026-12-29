@@ -1,0 +1,61 @@
+# VisualStatus Studio
+
+> Estudio de Andrés Betancur en Bogotá, Colombia: producción virtual, realidad virtual, video mapping, instalaciones interactivas, animación 3D y VJ.
+
+Contacto: WhatsApp +57 316 359 6618, usagui@outlook.com, Instagram @visualstatus.studio
+
+## [Producción virtual y streaming](https://visualstatus.co/produccion-virtual-y-streaming/)
+
+Producción virtual en Bogotá con Unreal Engine: set móvil con croma, volumen LED, tracking de cámara y transmisión multicámara para marcas y artistas.
+
+- **MANSCAPED, The Lawn Mower Ultra Gen 6**: Producción virtual para una marca de Estados Unidos, rodada en Colombia. Producción: LA Beast (Instagram); Pantalla, techo y tótems LED: paneles ABSEN PL XR PRO de 2,5 mm; Procesamiento: Brompton SX40, HDR de 10 bits; Sistema: Disguise y Unreal Engine; Cámara: ARRI Alexa 35; Lentes: Cooke S4/i; Tracking de cámara: ZEISS CinCraft Scenario; Volumen LED: LOMA, Bogotá; Rodaje: junio de 2026.
+- **Escenarios virtuales para DJ, con Tripton Multimedia**: Un DJ frente a un fondo verde y, en el monitor, un festival completo: público, humo, láseres y pirotecnia. Dirección: Andrés Betancur; Escenarios en tiempo real: Unreal Engine; Grabación: estudio propio con croma; 3D: con el apoyo de Tripton Multimedia.
+- **Gyzuz, «Fantasma», videoclip con producción virtual**: Una nave en el espacio y una ciudad de neón, sin salir del estudio. La pantalla pone el mundo detrás de las ventanas del set. Artista: Gyzuz; Dirección: Nanimac; 3D: Andrés Betancur (Usagui); Formato: videoclip.
+- **RGB, producción virtual para una exposición**: Un DJ toca frente a una tela verde y, en el monitor, está dentro de un mundo de puntos de luz que se mueve con la cámara. Exposición: RGB. Realidades generativas brillantes; Lugar: Cinemateca de Bogotá; Participación y producción virtual: Andrés Betancur; Fecha: junio de 2025.
+
+## [Realidad virtual / aumentada / extendida](https://visualstatus.co/realidad-virtual-aumentada-extendida/)
+
+Desarrollo de realidad virtual, aumentada y extendida en Unreal Engine, desde Bogotá: recorridos de arquitectura, galerías virtuales y activaciones de marca.
+
+- **Realidad virtual para visualización arquitectónica**: Recorridos interactivos por viviendas que todavía no se construyen. Diseñando espacios virtuales desde 2016; Desarrollo: Unreal Engine; Para: constructoras e ingenieros independientes; Prensa: ENTER.CO, septiembre de 2019.
+- **Sala Catatumbo, galería virtual para la JEP**: Una sala que se recorre con visor para conocer, caso por caso, las historias de las víctimas. Nació de un proceso de reconocimiento, junto a sus familias y comparecientes ante la Jurisdicción Especial para la Paz. Entidad: Jurisdicción Especial para la Paz, Colombia; Exhibición: Museo Digital de GIZ Colombia; Desarrollo de la Sala Catatumbo: Andrés Betancur, en Unreal Engine; Formato: realidad virtual con visor y controles; Año: 2025.
+- **Tigo Business Racing, carrera en realidad virtual**: Una activación que pone a cada invitado al volante. Quien lleva el visor corre contra el reloj y los demás siguen la carrera en la pantalla. Cliente: Tigo Business; Programación: Andrés Betancur, en Unreal Engine; Formato: activación de marca en realidad virtual; Visor: HTC VIVE Pro con estaciones de seguimiento; Fecha: diciembre de 2026.
+
+## [Video mapping](https://visualstatus.co/video-mapping/)
+
+Video mapping en Bogotá y otras ciudades de Colombia: fachadas, esculturas, restaurantes y escenarios. Contenido, calibración, blending y operación.
+
+- **Dreams & Food, Manizales**: La misma sala pasa de las nubes a un volcán, de un río a la playa. La imagen cubre las paredes y continúa sobre la mesa donde se sirve la cena. Proyección: 8 proyectores, panorámica de cerca de 10K; Paredes: 3600 × 1080 y 1800 × 1080 píxeles; Mesa: 3380 × 1080 píxeles; Sala virtual: Unreal Engine; Mapping y reproducción: Resolume Arena.
+- **Mapping en el Parque Caiké, Ibagué**: Una escultura monumental de dos indígenas, nativos de la región, cambia de piel en la noche. Cada rostro, cada pluma y cada mano recibe su propio color. Lugar: Parque Caiké, Ibagué, Tolima; Superficies: escultura de 13,5 metros y pantalla vertical; Mapping y reproducción: Resolume Arena; Año: 2025.
+
+## [Experiencias e instalaciones interactivas](https://visualstatus.co/experiencias-e-instalaciones-interactivas/)
+
+Instalaciones interactivas en Bogotá para museos, marcas y eventos: cámaras de tracking, sensores, TouchDesigner y proyección que responde al público.
+
+- **Proyección interactiva en Medellín Music Week**: Alguien entra a la sala y su silueta aparece en la pantalla, dibujada con luz. Cada movimiento deja un rastro de color. Desarrollo y montaje: Andrés Betancur; Interacción: cámaras de tracking y TouchDesigner; Mapping y blending: Resolume Arena, conectado con TouchDesigner; Colaboración: Tripton Multimedia y Medellín Music Week.
+
+## [Producción audiovisual y multimedia](https://visualstatus.co/produccion-audiovisual-y-multimedia/)
+
+Animación 3D y producción audiovisual en Bogotá: contenido para pantallas holográficas, producto en 3D, comerciales y visuales para escenario.
+
+- **Haceb, contenido 3D para pantallas holográficas**: Agua, tela y alimentos que parecen flotar en el aire. Cada tecnología de la marca se vuelve un objeto que gira frente al cliente. Cliente: Haceb Colombia; Líneas: lavado y refrigeración; Pantalla: ventilador holográfico en puntos de venta; Años: 2021 a 2023.
+- **Samsung, contenido para pantalla holográfica**: Dos teléfonos giran suspendidos y, entre ellos, aparece cada función: diseño, gaming, conectividad. Marca: Samsung; Pantalla: HYPERVSN, de ventiladores holográficos.
+- **Joyería en pantalla holográfica**: Un anillo gigante gira dentro de una vitrina de cristal y cada piedra atrapa la luz. Quien pasa por el centro comercial se detiene a mirarlo. Pantalla: HYPERVSN, de ventiladores holográficos; Formato: vitrina en centro comercial.
+- **Ultra Vape, comercial en 3D**: Un módulo cromado sobre la Luna, un astronauta que baja por la escalera y una cámara que los rodea. Marca: Ultra Vape; Desarrollo: Unreal Engine; Formato: comercial de 30 segundos; Año: 2021.
+- **#Koletaje40, pieza animada para un evento**: Bustos, cubos y esferas giran y se transforman para anunciar una fiesta. Evento: BDAY BASH, Cali, 2021; Formato: video cuadrado para redes.
+- **Black Coffee, propuesta gráfica en 3D**: Un busto de metal dorado gira en la oscuridad y la luz dibuja cada rasgo. Una prueba de concepto para explorar la imagen de su show en Cali. Tipo: propuesta gráfica, prueba de concepto; Artista: Black Coffee; Año: 2021.
+- **Inadisa, producto industrial en 3D**: Un fotocontrol y una línea de interruptores giran para mostrar cada pieza por dentro y por fuera, con el dato técnico justo al lado. Cliente: Inadisa; Productos: fotocontrol con su base e interruptores termomagnéticos; Formato: dos videos de 30 segundos.
+
+## [Producción técnica, VJ y escenografía](https://visualstatus.co/produccion-tecnica-vj-y-escenografia/)
+
+Producción técnica, VJ y escenografía en Bogotá: pantallas LED, proyección, sonido, iluminación y visuales en vivo para conciertos, festivales y marcas.
+
+- **Visuales en el Movistar Arena, 2025**: Bailarinas que se multiplican, rostros gigantes y figuras en espejo llenan la pantalla de un Movistar Arena a oscuras. Evento: concierto de Tiësto; Rol: visuales, Andrés Betancur; Lugar: Movistar Arena, Bogotá; Año: 2025.
+- **Tiësto en Bogotá, 2009**: Un escenario al aire libre, una multitud y un instante en el que pantallas, luces y pirotecnia estallan al tiempo. Evento: concierto de Tiësto; Marca: Philip Morris Colombia, patrocinador; Rol: VJ oficial de la marca, Andrés Betancur; Lugar: Bogotá, Colombia; Año: 2009.
+- **Festival Freedom, Medellín, 2014**: Rostros gigantes gritan desde pantallas en forma de rombo y bajan hasta la cabina del DJ. Todo el escenario se vuelve parte del show. Evento: Festival Freedom; Rol: VJ, visuales en vivo; Lugar: Medellín, Colombia; Año: 2014.
+- **Escenografía con proyección para DJ**: El DJ toca dentro de un cubo translúcido. La proyección lo envuelve, y su silueta aparece entre líneas y color. Evento: Techno Night; Formato: escenografía con proyección; Fotografía: Santiago Rojas.
+
+## [Andrés Betancur](https://visualstatus.co/sobre-mi/)
+
+Andrés Betancur dirige VisualStatus Studio en Bogotá. Más de 15 años entre producción audiovisual, 3D, programación, realidad virtual y video mapping.
+
