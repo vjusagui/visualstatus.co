@@ -4,6 +4,24 @@
         <loc>https://visualstatus.co/sitemap-index.xml</loc>
     </sitemap>
     <sitemap>
+        <loc>https://visualstatus.co/experiencias-e-instalaciones-interactivas-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://visualstatus.co/produccion-audiovisual-y-multimedia-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://visualstatus.co/produccion-tecnica-vj-y-escenografia-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://visualstatus.co/produccion-virtual-y-streaming-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://visualstatus.co/realidad-virtual-aumentada-extendida-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
         <loc>https://visualstatus.co/sobre-mi-sitemap.xml</loc>
+    </sitemap>
+    <sitemap>
+        <loc>https://visualstatus.co/video-mapping-sitemap.xml</loc>
     </sitemap>
 </sitemapindex>
