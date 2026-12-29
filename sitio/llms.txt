@@ -40,7 +40,6 @@ Animación 3D y producción audiovisual en Bogotá: contenido para pantallas hol
 
 - **Haceb, contenido 3D para pantallas holográficas**: Agua, tela y alimentos que parecen flotar en el aire. Cada tecnología de la marca se vuelve un objeto que gira frente al cliente. Cliente: Haceb Colombia; Líneas: lavado y refrigeración; Pantalla: ventilador holográfico en puntos de venta; Años: 2021 a 2023.
 - **Samsung, contenido para pantalla holográfica**: Dos teléfonos giran suspendidos y, entre ellos, aparece cada función: diseño, gaming, conectividad. Marca: Samsung; Pantalla: HYPERVSN, de ventiladores holográficos.
-- **Joyería en pantalla holográfica**: Un anillo gigante gira dentro de una vitrina de cristal y cada piedra atrapa la luz. Quien pasa por el centro comercial se detiene a mirarlo. Pantalla: HYPERVSN, de ventiladores holográficos; Formato: vitrina en centro comercial.
 - **Ultra Vape, comercial en 3D**: Un módulo cromado sobre la Luna, un astronauta que baja por la escalera y una cámara que los rodea. Marca: Ultra Vape; Desarrollo: Unreal Engine; Formato: comercial de 30 segundos; Año: 2021.
 - **#Koletaje40, pieza animada para un evento**: Bustos, cubos y esferas giran y se transforman para anunciar una fiesta. Evento: BDAY BASH, Cali, 2021; Formato: video cuadrado para redes.
 - **Black Coffee, propuesta gráfica en 3D**: Un busto de metal dorado gira en la oscuridad y la luz dibuja cada rasgo. Una prueba de concepto para explorar la imagen de su show en Cali. Tipo: propuesta gráfica, prueba de concepto; Artista: Black Coffee; Año: 2021.
