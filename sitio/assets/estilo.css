@@ -39,8 +39,8 @@ footer{position:sticky;bottom:0;z-index:20;box-sizing:border-box;height:78px;pad
 #ft a.mv.az:active{background:#c3ccd1;color:#020f15;padding:2px 12px 0 9px;box-shadow:inset 1px 1px 0 #020f15,inset -1px -1px 0 #fff,inset 3px 3px 0 #6f7f87,inset -3px -3px 0 #e6ecef}
 #ft a.mv.az:focus-visible{outline:1px dotted #020f15;outline-offset:-6px}
 @media(max-width:374px){#ft a.mv.az{margin-right:5px;padding:0 9px 0 6px;font-size:19px;gap:6px}#ft a.mv.az img{width:25px}}
-@media(max-width:700px){.cj strong,#rel,#av,main.pg h1,.pg h2,.cu .le,.wa{font-family:WbF,monospace}.cj strong,#rel,main.pg h1{--n:#fff;--l:#3bff00}#rel{--n:#3bff00;--l:#fff}}
-@media(max-width:700px){.cj strong,#rel,main.pg h1{color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(var(--n) 47%,var(--l) 47% 53%,var(--n) 53%) 0 100%/100% 300% no-repeat content-box;-webkit-background-clip:text;background-clip:text;animation:bar 2.4s linear infinite}}
+@media(max-width:700px){.cj strong,#rel,#av,main.pg h1,.pg h2,.cu .le,.wa{font-family:WbF,monospace}}.cj strong,#rel,main.pg h1{--n:#fff;--l:#3bff00}#rel{--n:#3bff00;--l:#fff}
+.cj strong,#rel,main.pg h1{color:transparent;-webkit-text-fill-color:transparent;background:linear-gradient(var(--n) 47%,var(--l) 47% 53%,var(--n) 53%) 0 100%/100% 300% no-repeat content-box;-webkit-background-clip:text;background-clip:text;animation:bar 2.4s linear infinite}
 @keyframes bar{from{background-position:0 85%}to{background-position:0 15%}}
 #top a.yo{box-sizing:border-box;height:36px;min-height:0;padding:0 14px 0 11px;gap:9px;background:#c3ccd1;color:#020f15;font:400 16px/1 Px95,Oxa,sans-serif;white-space:nowrap;box-shadow:inset -1px -1px 0 #020f15,inset 1px 1px 0 #fff,inset -3px -3px 0 #6f7f87,inset 3px 3px 0 #e6ecef}#top a.yo svg{width:18px;height:18px;fill:currentColor;flex:none}
 #top a.yo:hover{background:#d5dde1}#top a.yo:active{background:#c3ccd1;padding:2px 13px 0 12px;box-shadow:inset 1px 1px 0 #020f15,inset -1px -1px 0 #fff,inset 3px 3px 0 #6f7f87,inset -3px -3px 0 #e6ecef}#top a.yo:focus-visible{outline:1px dotted #020f15;outline-offset:-6px}

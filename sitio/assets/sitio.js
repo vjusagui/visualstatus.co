@@ -83,7 +83,7 @@ const ve=[b[0][1]<f[0][1],b[1][0]>f[1][0],b[2][1]>f[2][1],b[0][0]<f[0][0]];poli(
 for(let k=0;k<4;k++)if(ve[k]){const m=(k+1)%4;poli([f[k],f[m],b[m],b[k]],tono[k],l);o.strokeStyle=l;o.globalAlpha=.35;o.lineWidth=1.5;for(let r=1;r<4;r++){const u=r/4;o.beginPath();o.moveTo(f[k][0]+(b[k][0]-f[k][0])*u,f[k][1]+(b[k][1]-f[k][1])*u);o.lineTo(f[m][0]+(b[m][0]-f[m][0])*u,f[m][1]+(b[m][1]-f[m][1])*u);o.stroke()}o.globalAlpha=1}
 poli(f,act?G:az?A:'#03202b',l);const[x,y,e]=f[0];o.fillStyle=act?K:l;o.fillRect(x,y,PW*e,18*e);[0,1,2].forEach(k=>{o.fillStyle=act?G:K;o.fillRect(x+(9+k*15)*e,y+5*e,8*e,8*e)});
 const hj=(m,x,y,z)=>{const[u,v,e]=pr(x,y,z);o.drawImage(m.q,u,v,m.a*e,m.b*e)};hj(act?p.im2.sa:p.im2.s,p.x+11,p.y+p.iy+2,p.z);hj(act?p.im2.k:p.im2.g,p.x+11,p.y+p.iy,p.z-13);hj(act?p.im2.wk:p.im2.w,p.x+p.tx,p.y+p.ty,p.z-6);
-if(movil&&!rm&&!act){const m=p.im2.wv,[u,v,e]=pr(p.x+p.tx,p.y+p.ty,p.z-6),a=m.b*.15,y=(t/2.4%1)*(m.b+a*2)-a,y0=Math.max(0,y),y1=Math.min(m.b,y+a),k=m.q.height/m.b;if(y1>y0)o.drawImage(m.q,0,y0*k,m.q.width,(y1-y0)*k,u,v+y0*e,m.a*e,(y1-y0)*e)}
+if(!rm&&!act){const m=p.im2.wv,[u,v,e]=pr(p.x+p.tx,p.y+p.ty,p.z-6),a=m.b*.15,y=(t/2.4%1)*(m.b+a*2)-a,y0=Math.max(0,y),y1=Math.min(m.b,y+a),k=m.q.height/m.b;if(y1>y0)o.drawImage(m.q,0,y0*k,m.q.width,(y1-y0)*k,u,v+y0*e,m.a*e,(y1-y0)*e)}
 
 const B=bots[p.i].style;B.width=PW*e*E+'px';B.height=PH*e*E+'px';B.transform=`translate(${x*E}px,${y*E}px)`;B.zIndex=1000-p.z}
 // si el equipo va lento, baja sola la nitidez de las paredes
@@ -154,7 +154,7 @@ const im=$('lg'),lam=(q,x,y,a,b,z)=>{const[u,v,e]=pr(x,y,z);o.drawImage(q,u,v,a*
 if(O.L<3&&LU.t){if(O.L==2)for(let i=12;i>0;i--)lam(LU.t,LU.x,LU.y,LU.w,LU.h,ZN+i*9);brillo(im,t,lam)}
 if(O.N==2)for(let i=5;i>0;i--)tn.forEach(n=>lam(n.q,n.x,n.y,n.q.width,n.q.height,ZN+i*9));
 if(O.N==3)tn.forEach(n=>{const x=n.x-n.p*4,y=n.y+n.f*.02,a=n.a+n.p*8,b=n.f*1.3,C=[[x,y],[x+a,y],[x+a,y+b],[x,y+b]],F1=C.map(v=>pr(...v,ZN+4)),B1=C.map(v=>pr(...v,ZN+70));for(const k of[0,1,2,3]){const m=(k+1)%4;poli([F1[k],F1[m],B1[m],B1[k]],'#0a2f3d',g)}poli(F1,'#000608',g);o.fillStyle='#0b2a36';const[bx,by,e]=pr(n.x,n.y,ZN),q=n.p*.6*e;for(let i=-3;i<n.a/n.p+3;i++)for(let j=1;j<b/n.p-1;j++)o.fillRect(bx+i*n.p*e,by+j*n.p*e,q,q)});
-if(gt){nom.forEach((r,i)=>{puntos(r,-13,4,ZN,A,t,true);puntos(r,13,-4,ZN,i?W:G,t,true)})}{let y=0,a=0;if(movil&&!rm&&nom[0].length){const y1=nom[0][0][1],h=nom[1][nom[1].length-1][1]-y1;a=h*.13;y=y1-a+(t/2.4%1)*(h+a*3)}nom.forEach((r,i)=>puntos(r,0,0,ZN,i?G:W,t,true,a?[y,y+a,i?W:G]:0))}
+if(gt){nom.forEach((r,i)=>{puntos(r,-13,4,ZN,A,t,true);puntos(r,13,-4,ZN,i?W:G,t,true)})}{let y=0,a=0;if(!rm&&nom[0].length){const y1=nom[0][0][1],h=nom[1][nom[1].length-1][1]-y1;a=h*.13;y=y1-a+(t/2.4%1)*(h+a*3)}nom.forEach((r,i)=>puntos(r,0,0,ZN,i?G:W,t,true,a?[y,y+a,i?W:G]:0))}
 for(const p of[...pn].sort((a,b)=>b.z-a.z)){polvo(p.z);caja(p,t)}polvo(-999);
 if(!rm)estela(t);
 o.strokeStyle=g;o.lineWidth=3;o.strokeRect(10,10,WW-20,WH-20);o.strokeStyle=G;o.lineWidth=6;o.beginPath();for(const[a,b,i,j]of[[10,10,1,1],[WW-10,10,-1,1],[WW-10,WH-10,-1,-1],[10,WH-10,1,-1]]){o.moveTo(a+i*44,b);o.lineTo(a,b);o.lineTo(a,b+j*44)}o.stroke();
